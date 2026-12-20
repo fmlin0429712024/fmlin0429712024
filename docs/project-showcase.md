@@ -24,19 +24,19 @@ Chat-driven: a person opens the DSH web UI and talks to the agent.
 
 No chat UI — workflows and agents triggered by events or a schedule instead of a person typing a message (e.g. automated monitoring, scheduled audits, event-driven alerts). Same plugin architecture, a different profile. Not yet built — no plugin developed for it yet; placeholder for what's next.
 
-## Featured — Supplemental Benefits Scorecard: Build · Ship · Run *(in progress, v0.2 released)*
+## Featured — Supplemental Benefits Scorecard *(v0.2 released)*
 
 **🔗 [supplemental-benefits-scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard)** · **[Live demo](https://scorecard-web-dev-51058313466.us-central1.run.app)** (synthetic data)
 
-An executive scorecard for a Medicare Advantage supplemental benefits card, built end to end by one engineer: five source systems (eligibility, card processor, card service desk, rewards, contact center) become one governed report where every number traces to a source field and a written rule.
+A governed executive scorecard for a Medicare Advantage supplemental benefits card — taken from proof of concept to production on Google Cloud by one engineer. Five systems run by different teams and vendors (eligibility, card processor, card service desk, rewards, contact center) each see part of the story; the scorecard joins them into one report where every number traces to a source field and a written rule.
 
-| Layer | What it shows |
+| | What it shows |
 | --- | --- |
-| **Build** | Code, config and data kept apart · raw → staging → presentation layers · a readiness gate that runs the pipeline exactly once, only when all five sources have landed · JSON-Schema contract between pipeline and front end |
-| **Ship** | GitHub Actions CI · CD to Cloud Run with keyless (OIDC) login · GitOps: Terraform planned on the PR, applied on merge · branch protection, CODEOWNERS, issues → PRs → releases |
-| **Run** | Terraform-managed GCP platform · least-privilege identities · event-driven trigger (Eventarc) · deadline alerting · access as code |
+| **Build** | Code, config and data kept apart · raw → staging → presentation · a readiness gate that runs the pipeline exactly once, only when all five sources have landed · JSON-Schema contract between pipeline and front end |
+| **Ship** | CI on every PR · CD to Cloud Run with keyless (OIDC) login · GitOps: Terraform planned on the PR, applied on merge · branch protection, CODEOWNERS, issues → PRs → releases |
+| **Run** | GCP platform as code · one least-privilege identity per job · event-driven trigger (Eventarc) · late-delivery alert · access as code |
 
-Python · Next.js/TypeScript · Terraform · GCP (Cloud Run, Cloud Storage, Eventarc, Secret Manager) · GitHub Actions
+Domain first · deterministic first · AI does the work, a human approves. **Next:** full KPI set and source mapping for all six scorecard areas.
 
 ## Selected showcases
 
