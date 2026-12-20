@@ -40,10 +40,11 @@ Python · Next.js/TypeScript · Terraform · GCP (Cloud Run, Cloud Storage, Even
 
 ## Selected showcases
 
-Depth by area: **healthcare operations (6)** — deepest and most recent; cross-industry lifecycle labs (3); industrial (1); financial (1); Palantir Foundry below.
+Depth by area: **healthcare operations (7)** — deepest and most recent; cross-industry lifecycle labs (3); industrial (1); financial (1); Palantir Foundry below.
 
 | Project | What it is | Area |
 | --- | --- | --- |
+| [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) | Governed executive scorecard for a Medicare Advantage benefits card — 5 sources to one report; CI/CD, GitOps, Terraform on GCP · [live demo](https://scorecard-web-dev-51058313466.us-central1.run.app) | Healthcare |
 | [Agentic CareLoop for ICHD](https://github.com/fmlin0429712024/ichd-agentic-system) | Agentic care coordination loop for in-center hemodialysis | Healthcare |
 | [ICHD Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Governed clinical-documentation audit pipeline — the engine behind CDI Audit | Healthcare |
 | [ESRD Risk Adjudication](https://github.com/fmlin0429712024/esrd-risk-adjudication-evolution) | As-is → to-be risk adjudication workflow evolution | Healthcare |
