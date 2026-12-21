@@ -38,13 +38,28 @@ A governed executive scorecard for a Medicare Advantage supplemental benefits ca
 
 Domain first · deterministic first · AI does the work, a human approves. **Next:** full KPI set and source mapping for all six scorecard areas.
 
+## Featured — MA Bid Pricing Agent *(v0.4 released)*
+
+**🔗 [ma-bid-pricing-agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent)** (synthetic data)
+
+Agentic Medicare Advantage + Part D bid pricing. Every year health plans price their bids in the CMS Bid Pricing Tool — traditionally Excel macros and SAS across several teams. Here a business leader states a goal (*5% margin, $0 premium*), Claude Code skills and sub-agents set the assumptions, and a small deterministic engine does the actuarial math and writes the bid into the official CMS workbooks.
+
+| | What it shows |
+| --- | --- |
+| **Actuarial skeleton** | IBNR completion (chain ladder) · trend projection · credibility blending · induced utilization · revenue requirement · benchmark, rebate and premium · goal seek · Part D priced by drug class (GLP-1, oncology, …) |
+| **Decouple data from Excel** | A JSON bid package is the contract; Excel is only the publishing format. Input cells are patched in place, so CMS macros and validations stay intact — and the templates' own formulas reproduce the engine (MA $1,018.78 vs $1,018.83 PMPM; Part D to the cent) |
+| **Agents decide, tools compute** | Deterministic use cases (MA $0 premium, trend shock, Part D new-drug launch) with golden results locked in CI · scenario & sensitivity in one command · milestones → issues → PRs → releases |
+
+Domain first · deterministic first · AI does the work, a human approves. **Next:** open-ended conversation — a business leader asks anything, agents turn it into new use cases.
+
 ## Selected showcases
 
-Depth by area: **healthcare operations (7)** — deepest and most recent; cross-industry lifecycle labs (3); industrial (1); financial (1); Palantir Foundry below.
+Depth by area: **healthcare operations (8)** — deepest and most recent; cross-industry lifecycle labs (3); industrial (1); financial (1); Palantir Foundry below.
 
 | Project | What it is | Area |
 | --- | --- | --- |
 | [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) | Governed executive scorecard for a Medicare Advantage benefits card — 5 sources to one report; CI/CD, GitOps, Terraform on GCP · [live demo](https://scorecard-web-dev-51058313466.us-central1.run.app) | Healthcare |
+| [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Agentic Medicare Advantage + Part D bid pricing — goal in, converged bid out, written into the official CMS Bid Pricing Tools | Healthcare |
 | [Agentic CareLoop for ICHD](https://github.com/fmlin0429712024/ichd-agentic-system) | Agentic care coordination loop for in-center hemodialysis | Healthcare |
 | [ICHD Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Governed clinical-documentation audit pipeline — the engine behind CDI Audit | Healthcare |
 | [ESRD Risk Adjudication](https://github.com/fmlin0429712024/esrd-risk-adjudication-evolution) | As-is → to-be risk adjudication workflow evolution | Healthcare |
