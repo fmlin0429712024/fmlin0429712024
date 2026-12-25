@@ -8,7 +8,7 @@ My recent work centers on healthcare operations. My background also includes 25 
 
 **Latest:**
 
-- [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) — a governed executive scorecard for a Medicare Advantage benefits card, taken from proof of concept to production on Google Cloud: CI/CD, GitOps, Terraform. ([live demo](https://scorecard-web-dev-51058313466.us-central1.run.app))
+- [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) — a complete, LLM-driven SDLC loop on GitHub and Google Cloud: business notes become an issue, an AI-built PR, CI, release QA on dev and a human-approved prod release, with data contracts and daily ops checks feeding problems back in as new issues. The case is an executive scorecard for a Medicare Advantage benefits card. ([live demo](https://scorecard-web-prod-51058313466.us-central1.run.app))
 - [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) — agentic Medicare Advantage + Part D bid pricing that replaces the Excel-macro/SAS workflow: Claude Code skills and sub-agents decide, a deterministic Python engine computes, and the bid is written into the official CMS Bid Pricing Tools, whose own formulas reproduce the engine's numbers.
 
 **Currently building:** LinkHealth — an AI service company for healthcare operations, built as composable plugins on DeepSeek Harness (every capability is a plugin, every product is a profile).
