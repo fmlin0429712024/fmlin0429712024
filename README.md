@@ -6,7 +6,9 @@ I turn complex, regulated operations into practical, governed Agentic AI workflo
 
 My recent work centers on healthcare operations. My background also includes 25 years across enterprise architecture, industrial IoT, energy, manufacturing, technical consulting, and solution delivery.
 
-## AI Product Lab
+## Latest: AI Product Lab
+
+*My newest work. Earlier projects across healthcare, industrial and financial services are in the [Project Showcase](docs/project-showcase.md).*
 
 **AI can build it fast. The hard part is proving it works, and knowing what to do next.**
 
