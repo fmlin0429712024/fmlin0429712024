@@ -30,6 +30,8 @@ It answers three questions about any AI product:
 | [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis notes | The whole loop, turning: an exam before release, expert corrections after it, and [five scripted nurses](https://github.com/fmlin0429712024/clinical-documentation-audit-poc/blob/main/docs/5-operate/feedback.md) who rehearse both in CI |
 | [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Medicare Advantage and Part D bid pricing | A live conversation: agents set the goals, a pricing engine does the math |
 
+**Next: two flywheels, one person.** The next step is to run the Clinical Documentation Audit and the MA Bid Pricing Agent side by side, on the same method, and find out how much one person can direct. The habit I'm training: every time a step needs me, ask whether a check or a second AI could take it. What should be left is what only a person can do: decide what good looks like, and sign off the release.
+
 **Start your own:** [AI Product Starter](https://github.com/fmlin0429712024/ai-product-starter) packages the method as a free GitHub template. Want it running in your organization? [Let's talk](mailto:fmlin429@gmail.com).
 
 ---
