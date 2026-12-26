@@ -12,18 +12,22 @@ My recent work centers on healthcare operations. My background also includes 25 
 
 **AI can build it fast. The hard part is proving it works, and knowing what to do next.**
 
-One method, covering the full product development life cycle (PDLC), with the SDLC inside it: build, gate, ship, measure, then improve or retire. It answers three questions about any AI product:
+One method, end to end: the product development life cycle (PDLC), with the engineering one (SDLC) inside it.
+
+![The product loop, bet, exam, deliver, feedback, rule, with the engineering loop, issue, PR, CI, merge, inside it](docs/images/loop.svg)
+
+It answers three questions about any AI product:
 
 1. **Is quality enforced, or just promised?** Every change goes through a PR, CI and a human sign-off.
 2. **Who checks the AI?** Code decides what has one right answer. Evals score the rest, and a person settles the disputes.
-3. **Does it earn its place after launch?** Pass and kill lines are set up front: continue, pivot or retire. Next on the roadmap: closing this loop with real user feedback.
+3. **Does it earn its place after launch?** Pass and kill lines are set up front: continue, pivot or retire. Experts correct the AI in their own words, and each correction comes back as an issue.
 
 **Three projects, same method, different problems:**
 
 | Project | The case | What sets it apart |
 |---|---|---|
 | [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) | Enterprise reporting for a Medicare Advantage benefits card | Cloud delivery, from a business request to production ([live demo](https://scorecard-web-prod-51058313466.us-central1.run.app)) |
-| [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis notes | Judgment on fixed records: one AI judges, a second challenges it, a nurse decides when they disagree |
+| [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis notes | The whole loop, turning: an exam before release, expert corrections after it, and [five scripted nurses](https://github.com/fmlin0429712024/clinical-documentation-audit-poc/blob/main/docs/5-operate/feedback.md) who rehearse both in CI |
 | [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Medicare Advantage and Part D bid pricing | A live conversation: agents set the goals, a pricing engine does the math |
 
 **Start your own:** [AI Product Starter](https://github.com/fmlin0429712024/ai-product-starter) packages the method as a free GitHub template. Want it running in your organization? [Let's talk](mailto:fmlin429@gmail.com).
