@@ -12,7 +12,7 @@ My recent work centers on healthcare operations. My background also includes 25 
 
 One method, end to end: the product development life cycle (PDLC), with the engineering one (SDLC) inside it.
 
-![The product loop, PRD, offline evals, release, online evals, with the engineering loop, issue, PR, CI, merge, inside it](docs/images/flywheel-evals.svg)
+![The product loop, PRD, evals, release, feedback, with the engineering loop, issue, PR, CI, merge, inside it](docs/images/flywheel.svg)
 
 It answers three questions about any AI product:
 
