@@ -20,13 +20,13 @@ It answers three questions about any AI product:
 2. **Who checks the AI?** Code decides what has one right answer. For the rest, **offline evals** score it against a gold set before release, and a person settles the disputes.
 3. **Does it earn its place after launch?** Pass and kill lines are set up front: continue, pivot or retire. **Online evals** go on in real use, where nobody has the answers yet: experts correct the AI in their own words, and each correction comes back as an issue.
 
-**Three projects, same method, different problems:**
+**Three projects, chosen to show three kinds of work.** In the first two, AI makes the judgment, so the hard part is proving it is good. In the third the answers are exact, so the hard part is delivering them safely, every time.
 
-| Project | The case | What it shows |
-|---|---|---|
-| [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis treatment records | **AI that thinks like an audit nurse**, reviewing each record in a high-stakes operation |
-| [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Medicare Advantage bid pricing | **AI that thinks like an actuary**, setting up hypothetical 2027 data from history |
-| [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) | Enterprise reporting for a Medicare Advantage benefits card | Cloud delivery, from a business request to production ([live demo](https://scorecard-web-prod-51058313466.us-central1.run.app)) |
+| Project | What it shows |
+|---|---|
+| **Audit**<br/>[Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc)<br/>*AI that thinks like an audit nurse* | **The basic flow: judge what is in front of you, against an expert's standard.**<br/>**Batch evaluation** is where automation pays off most: a whole gold set is scored in one run, on every version, at a speed no manual QA can match. After release the same standard goes on working, with an expert in the loop. Scripted users rehearse it all in CI. |
+| **Forecast**<br/>[MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent)<br/>*AI that thinks like an actuary* | **The same flow, plus time.**<br/>A forecast has two judges: the expert, who can say today whether the reasoning is sound, and reality, which says later whether it came true (actual vs. expected). The first is running: a second AI grades the reasoning, after passing a test of its own. The second is next. |
+| **Pipeline**<br/>[Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard)<br/>*Executive reporting from four data feeds* | **Classic CI/CD, all the way to the cloud.**<br/>No AI in the product, so tests and data contracts decide. Terraform provisions the infrastructure, the same image is promoted from dev to production, and a person signs off. AI works on the pipeline instead: it drafts issues, writes code and reviews it. [Live demo](https://scorecard-web-prod-51058313466.us-central1.run.app) |
 
 **Start your own:** [AI Product Starter](https://github.com/fmlin0429712024/ai-product-starter) packages the method as a free GitHub template.
 
