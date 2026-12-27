@@ -22,11 +22,11 @@ It answers three questions about any AI product:
 
 **Three projects, same method, different problems:**
 
-| Project | The case | What sets it apart |
+| Project | The case | What it shows |
 |---|---|---|
+| [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis treatment records | **AI that thinks like an audit nurse**, reviewing each record in a high-stakes operation |
+| [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Medicare Advantage bid pricing | **AI that thinks like an actuary**, setting up hypothetical 2027 data from history |
 | [Supplemental Benefits Scorecard](https://github.com/fmlin0429712024/supplemental-benefits-scorecard) | Enterprise reporting for a Medicare Advantage benefits card | Cloud delivery, from a business request to production ([live demo](https://scorecard-web-prod-51058313466.us-central1.run.app)) |
-| [Clinical Documentation Audit](https://github.com/fmlin0429712024/clinical-documentation-audit-poc) | Auditing hemodialysis notes | The whole loop, turning: an exam before release, expert corrections after it, and [five scripted nurses](https://github.com/fmlin0429712024/clinical-documentation-audit-poc/blob/main/docs/5-operate/feedback.md) who rehearse both in CI |
-| [MA Bid Pricing Agent](https://github.com/fmlin0429712024/ma-bid-pricing-agent) | Medicare Advantage and Part D bid pricing | A live conversation: agents set the goals, a pricing engine does the math |
 
 **Start your own:** [AI Product Starter](https://github.com/fmlin0429712024/ai-product-starter) packages the method as a free GitHub template.
 
