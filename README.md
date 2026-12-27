@@ -17,8 +17,8 @@ One method, end to end: the product development life cycle (PDLC), with the engi
 It answers three questions about any AI product:
 
 1. **Is quality enforced, or just promised?** Every change goes through a PR, CI and a human sign-off.
-2. **Who checks the AI?** Code decides what has one right answer. Evals score the rest, and a person settles the disputes.
-3. **Does it earn its place after launch?** Pass and kill lines are set up front: continue, pivot or retire. Experts correct the AI in their own words, and each correction comes back as an issue.
+2. **Who checks the AI?** Code decides what has one right answer. For the rest, **offline evals** score it against a gold set before release, and a person settles the disputes.
+3. **Does it earn its place after launch?** Pass and kill lines are set up front: continue, pivot or retire. **Online evals** go on in real use, where nobody has the answers yet: experts correct the AI in their own words, and each correction comes back as an issue.
 
 **Three projects, same method, different problems:**
 
